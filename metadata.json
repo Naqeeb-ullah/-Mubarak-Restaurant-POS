@@ -1,0 +1,5 @@
+{
+  "name": " Mubarak Restaurant POS",
+  "description": "A comprehensive Point of Sale (POS) system for Mubarak Restaurant, featuring order management, invoicing, table management, a kitchen display system, and sales analytics, all tailored for Pakistani currency (PKR).",
+  "requestFramePermissions": []
+}
